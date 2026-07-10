@@ -1,4 +1,7 @@
-<h1 align="center">I'm Alexandre Costa</h1>
+<h1 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&pause=1000&color=0E74A5&center=true&vCenter=true&width=600&lines=I'm+Alexandre+Costa;CS+Student+%40+FEUP;Problem+Solver;Passionate+about+IT" alt="Typing SVG" />
+</h1>
+
 <h3 align="center">💻 A passionate IT student from Portugal</h3>
 
 <p align="center">
@@ -11,70 +14,113 @@
 
 ---
 
-<h3 align="center">🎯 I like to solve programming problems on</h3>
+<h3 align="center">🛠️ Tech Stack</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/Haskell-5D4F85?style=for-the-badge&logo=haskell&logoColor=white" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+</p>
+
+---
+
+<h3 align="center">🔗 Connect with me</h3>
 <p align="center">
   <a href="https://leetcode.com/alexandrecosta_04" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="LeetCode" height="40" width="40" />
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
+  </a>
+  <a href="mailto:costinhacosta2004@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+  <a href="https://github.com/alexandre2004costa" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
 </p>
 
 ---
 
+<h3 align="center">📊 GitHub Stats</h3>
+
+<table align="center">
+  <tr>
+    <td>
+      <img src="https://github-readme-stats.vercel.app/api?username=alexandre2004costa&show_icons=true&theme=onedark" alt="GitHub Stats" />
+    </td>
+    <td>
+      <img src="https://streak-stats.demolab.com?user=alexandre2004costa&theme=onedark" alt="GitHub Streak" />
+    </td>
+  </tr>
+</table>
+
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=alexandre2004costa&show_icons=true&theme=onedark" alt="GitHub Stats" width="450"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=alexandre2004costa&layout=compact&theme=onedark" alt="Top Languages" width="400"/>
 </p>
 
 <p align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=alexandre2004costa&theme=onedark&margin-w=15&margin-h=15" alt="GitHub Trophy" />
 </p>
 
+---
 
 <h2 align="left">📚 University Projects</h2>
 
-| UC (Course)  | Grade (0-20) | Project Name | Preview |
-|-------------------|-------|--------------------------| -------------------------------|
-| COMP (LEIC)          | 20.0  | [Compilers](https://github.com/alexandre2004costa/Compilers/tree/master) || 
-| FSI (LEIC)           | 20.0  | [Labs & CTFs](https://github.com/alexandre2004costa/FSI_LABS) || 
-| LCOM (LEIC)          | 19.9  | [Aerial Ambush Game](https://github.com/alexandre2004costa/Lcom-project) |![Aerial Ambush Game](https://github.com/alexandre2004costa/Lcom-project/blob/master/img/Aerial_Ambush.gif)|
-| DA (LEIC)            | 19.8  | [Water Flow](https://github.com/SofiaX5/DA_1) ||
-| IA (LEIC)            | 19.5  | [Baker's Dozen Solitaire](https://github.com/SofiaX5/IA_Project1) ||
-| LBAW (LEIC)          | 19.4  | [GatherGo Website](https://github.com/SofiaX5/LBAW_Project) |![](https://private-user-images.githubusercontent.com/132204152/410931907-fee3a837-a73b-4763-8b1d-4e768fd4b5bc.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MzkxOTk4NDQsIm5iZiI6MTczOTE5OTU0NCwicGF0aCI6Ii8xMzIyMDQxNTIvNDEwOTMxOTA3LWZlZTNhODM3LWE3M2ItNDc2My04YjFkLTRlNzY4ZmQ0YjViYy5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjUwMjEwJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI1MDIxMFQxNDU5MDRaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0zZGNjNWRjNmIzYjI4OTc4MDg0ZDkxMThlYzljMjFkMTRlNjExNDI5NWY4YWFkMzY4NDk3ZmVmNWY5NjFmNmFjJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.sHusXZH-JezZKXWt9LO22yd0ZY8R1gVUzsOofut3VD4)|
-| DA (LEIC)            | 19.4  | [Traveling Salesman Problem Heuristic Techniques](https://github.com/alexandre2004costa/AlexandreX5_D2) ||
-| AED (LEIC)           | 19.3  | [Travelling System](https://github.com/berno9/ProjetoAED2) ||
-| CPD (LEIC)           | 19.0  |  [2 Assigns (Chat Rooms & Parallel tests)](https://github.com/alexandre2004costa/CPD) ||
-| CG (LEIC)            | 19.0  | [Scene w Heli, Fire, Water ...](https://github.com/alexandre2004costa/Computa-o-Gr-fica) ||
-| SAAD (MECD)           | 18.4  | [Mixed-integer Programming and Constraint Programming on Aircraft Landing](https://github.com/gksoztrk/saad_project) ||
-| PFL (LEIC)           | 18.4  | [Haskell Graph Functions](https://github.com/alexandre2004costa/PFL-project) ||
-| PFL (LEIC)           | 18.3  | [Blinq](https://github.com/alexandre2004costa/PFL2) ||
-| PI (LEIC)            | 18.0  | [Spiking Neural Networks](https://github.com/alexandre2004costa/Spinking-Neural-Networks) | ![](https://github.com/alexandre2004costa/Spinking-Neural-Networks/blob/master/SNN.gif)|
-| IA (LEIC)            | 18.0  | [Loan aproval prediction](https://github.com/alexandre2004costa/IA_project2) ||
-| LTW (LEIC)           | 17.5  | [DABintage Website](https://github.com/FEUP-LTW-2024/ltw-project-2024-ltw04g06) ||
-| ESOF (LEIC)          | 17.5  | [ForumFlow App](https://github.com/FEUP-LEIC-ES-2023-24/2LEIC04T5) ||
-| IAS (MIA)            | 17.0  | [Synthetic Datasets as an Ethical Laboratory](https://github.com/alexandre2004costa/Synthetic_Datasets_as_an_Ethical_Laboratory) ||
-| ICD (MIA)            | 17.0  | [Predicting Heart diseases on children](https://github.com/alexandre2004costa/ICD) ||
-| LDTS (LEIC)          | 14.5  | [PacMan Game](https://github.com/FEUP-LDTS-2023/project-l04gr04) | ![PacMan Game](https://github.com/FEUP-LDTS-2023/project-l04gr04/blob/master/gifs_images/scattergif.gif) |
+<h3 align="left">LEIC</h3>
 
+| UC | Grade | Project Name | Preview |
+|----|-------|--------------|---------|
+| COMP | ![](https://img.shields.io/badge/20.0-🏆-gold) | [Compilers](https://github.com/alexandre2004costa/Compilers/tree/master) | ![](https://img.shields.io/badge/preview-N%2FA-lightgrey) |
+| FSI  | ![](https://img.shields.io/badge/20.0-🏆-gold) | [Labs & CTFs](https://github.com/alexandre2004costa/FSI_LABS) | ![](https://img.shields.io/badge/preview-N%2FA-lightgrey) |
+| LCOM | ![](https://img.shields.io/badge/19.9-⭐-brightgreen) | [Aerial Ambush Game](https://github.com/alexandre2004costa/Lcom-project) | ![Aerial Ambush Game](https://github.com/alexandre2004costa/Lcom-project/blob/master/img/Aerial_Ambush.gif) |
+| DA   | ![](https://img.shields.io/badge/19.8-⭐-brightgreen) | [Water Flow](https://github.com/SofiaX5/DA_1) | ![](https://img.shields.io/badge/preview-N%2FA-lightgrey) |
+| IA   | ![](https://img.shields.io/badge/19.5-⭐-brightgreen) | [Baker's Dozen Solitaire](https://github.com/SofiaX5/IA_Project1) | ![](https://img.shields.io/badge/preview-N%2FA-lightgrey) |
+| LBAW | ![](https://img.shields.io/badge/19.4-⭐-brightgreen) | [GatherGo Website](https://github.com/SofiaX5/LBAW_Project) | ![](https://private-user-images.githubusercontent.com/132204152/410931907-fee3a837-a73b-4763-8b1d-4e768fd4b5bc.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MzkxOTk4NDQsIm5iZiI6MTczOTE5OTU0NCwicGF0aCI6Ii8xMzIyMDQxNTIvNDEwOTMxOTA3LWZlZTNhODM3LWE3M2ItNDc2My04YjFkLTRlNzY4ZmQ0YjViYy5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjUwMjEwJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI1MDIxMFQxNDU5MDRaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0zZGNjNWRjNmIzYjI4OTc4MDg0ZDkxMThlYzljMjFkMTRlNjExNDI5NWY4YWFkMzY4NDk3ZmVmNWY5NjFmNmFjJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.sHusXZH-JezZKXWt9LO22yd0ZY8R1gVUzsOofut3VD4) |
+| DA   | ![](https://img.shields.io/badge/19.4-⭐-brightgreen) | [Traveling Salesman Problem Heuristic Techniques](https://github.com/alexandre2004costa/AlexandreX5_D2) | ![](https://img.shields.io/badge/preview-N%2FA-lightgrey) |
+| AED  | ![](https://img.shields.io/badge/19.3-⭐-brightgreen) | [Travelling System](https://github.com/berno9/ProjetoAED2) | ![](https://img.shields.io/badge/preview-N%2FA-lightgrey) |
+| CPD  | ![](https://img.shields.io/badge/19.0-⭐-brightgreen) | [2 Assigns (Chat Rooms & Parallel tests)](https://github.com/alexandre2004costa/CPD) | ![](https://img.shields.io/badge/preview-N%2FA-lightgrey) |
+| CG   | ![](https://img.shields.io/badge/19.0-⭐-brightgreen) | [Scene w Heli, Fire, Water ...](https://github.com/alexandre2004costa/Computa-o-Gr-fica) | ![](https://img.shields.io/badge/preview-N%2FA-lightgrey) |
+| PFL  | ![](https://img.shields.io/badge/18.4-🔵-blue) | [Haskell Graph Functions](https://github.com/alexandre2004costa/PFL-project) | ![](https://img.shields.io/badge/preview-N%2FA-lightgrey) |
+| PFL  | ![](https://img.shields.io/badge/18.3-🔵-blue) | [Blinq](https://github.com/alexandre2004costa/PFL2) | ![](https://img.shields.io/badge/preview-N%2FA-lightgrey) |
+| PI   | ![](https://img.shields.io/badge/18.0-🔵-blue) | [Spiking Neural Networks](https://github.com/alexandre2004costa/Spinking-Neural-Networks) | ![](https://github.com/alexandre2004costa/Spinking-Neural-Networks/blob/master/SNN.gif) |
+| IA   | ![](https://img.shields.io/badge/18.0-🔵-blue) | [Loan Approval Prediction](https://github.com/alexandre2004costa/IA_project2) | ![](https://img.shields.io/badge/preview-N%2FA-lightgrey) |
+| LTW  | ![](https://img.shields.io/badge/17.5-🔵-blue) | [DABintage Website](https://github.com/FEUP-LTW-2024/ltw-project-2024-ltw04g06) | ![](https://img.shields.io/badge/preview-N%2FA-lightgrey) |
+| ESOF | ![](https://img.shields.io/badge/17.5-🔵-blue) | [ForumFlow App](https://github.com/FEUP-LEIC-ES-2023-24/2LEIC04T5) | ![](https://img.shields.io/badge/preview-N%2FA-lightgrey) |
+| LDTS | ![](https://img.shields.io/badge/14.5-🔵-blue) | [PacMan Game](https://github.com/FEUP-LDTS-2023/project-l04gr04) | ![PacMan Game](https://github.com/FEUP-LDTS-2023/project-l04gr04/blob/master/gifs_images/scattergif.gif) |
+
+<h3 align="left">MIA</h3>
+
+| UC | Grade | Project Name | Preview |
+|----|-------|--------------|---------|
+| SAAD | ![](https://img.shields.io/badge/18.4-🔵-blue) | [Mixed-integer Programming and Constraint Programming on Aircraft Landing](https://github.com/gksoztrk/saad_project) | ![](https://img.shields.io/badge/preview-N%2FA-lightgrey) |
+| IAS  | ![](https://img.shields.io/badge/17.0-🔵-blue) | [Synthetic Datasets as an Ethical Laboratory](https://github.com/alexandre2004costa/Synthetic_Datasets_as_an_Ethical_Laboratory) | ![](https://img.shields.io/badge/preview-N%2FA-lightgrey) |
+| ICD  | ![](https://img.shields.io/badge/17.0-🔵-blue) | [Predicting Heart diseases on children](https://github.com/alexandre2004costa/ICD) | ![](https://img.shields.io/badge/preview-N%2FA-lightgrey) |
 
 ---
 
 <h2 align="left">💻 Personal Projects</h2>
 
-| Area    | Project name |  Preview |
-|---------|--------------|----------|
-| Web     | [Pokemon](https://github.com/alexandre2004costa/Pokemon) | ![Pokemon](https://github.com/alexandre2004costa/Pokemon/blob/main/Animation.gif) |
-| Python  | [Casino](https://github.com/alexandre2004costa/Casino) | ![Casino](https://github.com/alexandre2004costa/Casino/blob/master/Animation2.gif) |
-| Python  | [NumberGuess](https://github.com/alexandre2004costa/NumbersAI) | ![NumberGuess](https://github.com/alexandre2004costa/NumbersAI/blob/main/Animationm.gif) |
-| Web     | [Wordl](https://github.com/alexandre2004costa/Wordl) | ![Wordl](https://github.com/alexandre2004costa/Wordl/blob/main/Animation.gif) |
-| Python  | [NotePad](https://github.com/alexandre2004costa/NotePad) | ![NotePad](https://github.com/alexandre2004costa/NotePad/blob/main/Animation.gif) |
-| Web     | [Flappy Bird](https://github.com/alexandre2004costa/Flappy-Bird) | ![Flappy Bird](https://github.com/alexandre2004costa/Flappy-Bird/blob/main/Animation.gif) |
-| Python  | [PaintBoard](https://github.com/alexandre2004costa/PaintBoard) | ![PaintBoard](https://github.com/alexandre2004costa/PaintBoard/blob/main/Animation.gif) |
-| Web     | [Smash](https://github.com/alexandre2004costa/Smash_Game) | ![Smash](https://github.com/alexandre2004costa/Smash_Game/blob/main/Animation.gif) |
-
-
-
-
+| Area | Project Name | Preview |
+|------|--------------|---------|
+| 🌐 Web    | [Pokemon](https://github.com/alexandre2004costa/Pokemon) | ![Pokemon](https://github.com/alexandre2004costa/Pokemon/blob/main/Animation.gif) |
+| 🐍 Python | [Casino](https://github.com/alexandre2004costa/Casino) | ![Casino](https://github.com/alexandre2004costa/Casino/blob/master/Animation2.gif) |
+| 🐍 Python | [NumberGuess](https://github.com/alexandre2004costa/NumbersAI) | ![NumberGuess](https://github.com/alexandre2004costa/NumbersAI/blob/main/Animationm.gif) |
+| 🌐 Web    | [Wordl](https://github.com/alexandre2004costa/Wordl) | ![Wordl](https://github.com/alexandre2004costa/Wordl/blob/main/Animation.gif) |
+| 🐍 Python | [NotePad](https://github.com/alexandre2004costa/NotePad) | ![NotePad](https://github.com/alexandre2004costa/NotePad/blob/main/Animation.gif) |
+| 🌐 Web    | [Flappy Bird](https://github.com/alexandre2004costa/Flappy-Bird) | ![Flappy Bird](https://github.com/alexandre2004costa/Flappy-Bird/blob/main/Animation.gif) |
+| 🐍 Python | [PaintBoard](https://github.com/alexandre2004costa/PaintBoard) | ![PaintBoard](https://github.com/alexandre2004costa/PaintBoard/blob/main/Animation.gif) |
+| 🌐 Web    | [Smash](https://github.com/alexandre2004costa/Smash_Game) | ![Smash](https://github.com/alexandre2004costa/Smash_Game/blob/main/Animation.gif) |
 
 ---
 
-<h2 align="left">📫 How to reach me:</h2>
-<p align="left">Email: costinhacosta2004@gmail.com</p>
+<h2 align="left">📫 How to reach me</h2>
+<p align="left">
+  <a href="mailto:costinhacosta2004@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+</p>

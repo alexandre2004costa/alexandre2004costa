@@ -71,35 +71,40 @@
 
 <h2 align="left">📚 University Projects</h2>
 
-<h3 align="left">LEIC</h3>
+<h3 align="left">LEIC — Licenciatura em Engenharia Informática e Computação</h3>
 
-| UC | Grade | Project Name | Preview |
-|----|-------|--------------|---------|
-| COMP | ![](https://img.shields.io/badge/20.0-🏆-gold) | [Compilers](https://github.com/alexandre2004costa/Compilers/tree/master) | ![](https://img.shields.io/badge/preview-N%2FA-lightgrey) |
-| FSI  | ![](https://img.shields.io/badge/20.0-🏆-gold) | [Labs & CTFs](https://github.com/alexandre2004costa/FSI_LABS) | ![](https://img.shields.io/badge/preview-N%2FA-lightgrey) |
-| LCOM | ![](https://img.shields.io/badge/19.9-⭐-brightgreen) | [Aerial Ambush Game](https://github.com/alexandre2004costa/Lcom-project) | ![Aerial Ambush Game](https://github.com/alexandre2004costa/Lcom-project/blob/master/img/Aerial_Ambush.gif) |
-| DA   | ![](https://img.shields.io/badge/19.8-⭐-brightgreen) | [Water Flow](https://github.com/SofiaX5/DA_1) | ![](https://img.shields.io/badge/preview-N%2FA-lightgrey) |
-| IA   | ![](https://img.shields.io/badge/19.5-⭐-brightgreen) | [Baker's Dozen Solitaire](https://github.com/SofiaX5/IA_Project1) | ![](https://img.shields.io/badge/preview-N%2FA-lightgrey) |
-| LBAW | ![](https://img.shields.io/badge/19.4-⭐-brightgreen) | [GatherGo Website](https://github.com/SofiaX5/LBAW_Project) | ![](https://private-user-images.githubusercontent.com/132204152/410931907-fee3a837-a73b-4763-8b1d-4e768fd4b5bc.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MzkxOTk4NDQsIm5iZiI6MTczOTE5OTU0NCwicGF0aCI6Ii8xMzIyMDQxNTIvNDEwOTMxOTA3LWZlZTNhODM3LWE3M2ItNDc2My04YjFkLTRlNzY4ZmQ0YjViYy5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjUwMjEwJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI1MDIxMFQxNDU5MDRaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0zZGNjNWRjNmIzYjI4OTc4MDg0ZDkxMThlYzljMjFkMTRlNjExNDI5NWY4YWFkMzY4NDk3ZmVmNWY5NjFmNmFjJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.sHusXZH-JezZKXWt9LO22yd0ZY8R1gVUzsOofut3VD4) |
-| DA   | ![](https://img.shields.io/badge/19.4-⭐-brightgreen) | [Traveling Salesman Problem Heuristic Techniques](https://github.com/alexandre2004costa/AlexandreX5_D2) | ![](https://img.shields.io/badge/preview-N%2FA-lightgrey) |
-| AED  | ![](https://img.shields.io/badge/19.3-⭐-brightgreen) | [Travelling System](https://github.com/berno9/ProjetoAED2) | ![](https://img.shields.io/badge/preview-N%2FA-lightgrey) |
-| CPD  | ![](https://img.shields.io/badge/19.0-⭐-brightgreen) | [2 Assigns (Chat Rooms & Parallel tests)](https://github.com/alexandre2004costa/CPD) | ![](https://img.shields.io/badge/preview-N%2FA-lightgrey) |
-| CG   | ![](https://img.shields.io/badge/19.0-⭐-brightgreen) | [Scene w Heli, Fire, Water ...](https://github.com/alexandre2004costa/Computa-o-Gr-fica) | ![](https://img.shields.io/badge/preview-N%2FA-lightgrey) |
-| PFL  | ![](https://img.shields.io/badge/18.4-🔵-blue) | [Haskell Graph Functions](https://github.com/alexandre2004costa/PFL-project) | ![](https://img.shields.io/badge/preview-N%2FA-lightgrey) |
-| PFL  | ![](https://img.shields.io/badge/18.3-🔵-blue) | [Blinq](https://github.com/alexandre2004costa/PFL2) | ![](https://img.shields.io/badge/preview-N%2FA-lightgrey) |
-| PI   | ![](https://img.shields.io/badge/18.0-🔵-blue) | [Spiking Neural Networks](https://github.com/alexandre2004costa/Spinking-Neural-Networks) | ![](https://github.com/alexandre2004costa/Spinking-Neural-Networks/blob/master/SNN.gif) |
-| IA   | ![](https://img.shields.io/badge/18.0-🔵-blue) | [Loan Approval Prediction](https://github.com/alexandre2004costa/IA_project2) | ![](https://img.shields.io/badge/preview-N%2FA-lightgrey) |
-| LTW  | ![](https://img.shields.io/badge/17.5-🔵-blue) | [DABintage Website](https://github.com/FEUP-LTW-2024/ltw-project-2024-ltw04g06) | ![](https://img.shields.io/badge/preview-N%2FA-lightgrey) |
-| ESOF | ![](https://img.shields.io/badge/17.5-🔵-blue) | [ForumFlow App](https://github.com/FEUP-LEIC-ES-2023-24/2LEIC04T5) | ![](https://img.shields.io/badge/preview-N%2FA-lightgrey) |
-| LDTS | ![](https://img.shields.io/badge/14.5-🔵-blue) | [PacMan Game](https://github.com/FEUP-LDTS-2023/project-l04gr04) | ![PacMan Game](https://github.com/FEUP-LDTS-2023/project-l04gr04/blob/master/gifs_images/scattergif.gif) |
+| UC | Area | Grade | Project Name | Preview |
+|----|------|-------|--------------|---------|
+| COMP | 🔨 Compilers | ![](https://img.shields.io/badge/20.0-🏆-gold) | [Compilers](https://github.com/alexandre2004costa/Compilers/tree/master) | ![](https://img.shields.io/badge/preview-N%2FA-lightgrey) |
+| FSI  | 🔒 Cybersecurity | ![](https://img.shields.io/badge/20.0-🏆-gold) | [Labs & CTFs](https://github.com/alexandre2004costa/FSI_LABS) | ![](https://img.shields.io/badge/preview-N%2FA-lightgrey) |
+| LCOM | 🖥️ Low-Level Programming | ![](https://img.shields.io/badge/19.9-⭐-brightgreen) | [Aerial Ambush Game](https://github.com/alexandre2004costa/Lcom-project) | ![Aerial Ambush Game](https://github.com/alexandre2004costa/Lcom-project/blob/master/img/Aerial_Ambush.gif) |
+| DA   | 📐 Algorithm Design | ![](https://img.shields.io/badge/19.8-⭐-brightgreen) | [Water Flow](https://github.com/SofiaX5/DA_1) | ![](https://img.shields.io/badge/preview-N%2FA-lightgrey) |
+| IA   | 🤖 Artificial Intelligence | ![](https://img.shields.io/badge/19.5-⭐-brightgreen) | [Baker's Dozen Solitaire](https://github.com/SofiaX5/IA_Project1) | ![](https://img.shields.io/badge/preview-N%2FA-lightgrey) |
+| LBAW | 🌐 Web Development | ![](https://img.shields.io/badge/19.4-⭐-brightgreen) | [GatherGo Website](https://github.com/SofiaX5/LBAW_Project) | ![](https://private-user-images.githubusercontent.com/132204152/410931907-fee3a837-a73b-4763-8b1d-4e768fd4b5bc.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MzkxOTk4NDQsIm5iZiI6MTczOTE5OTU0NCwicGF0aCI6Ii8xMzIyMDQxNTIvNDEwOTMxOTA3LWZlZTNhODM3LWE3M2ItNDc2My04YjFkLTRlNzY4ZmQ0YjViYy5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjUwMjEwJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI1MDIxMFQxNDU5MDRaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0zZGNjNWRjNmIzYjI4OTc4MDg0ZDkxMThlYzljMjFkMTRlNjExNDI5NWY4YWFkMzY4NDk3ZmVmNWY5NjFmNmFjJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.sHusXZH-JezZKXWt9LO22yd0ZY8R1gVUzsOofut3VD4) |
+| DA   | 📐 Algorithm Design | ![](https://img.shields.io/badge/19.4-⭐-brightgreen) | [Traveling Salesman Problem Heuristic Techniques](https://github.com/alexandre2004costa/AlexandreX5_D2) | ![](https://img.shields.io/badge/preview-N%2FA-lightgrey) |
+| AED  | 🌳 Data Structures | ![](https://img.shields.io/badge/19.3-⭐-brightgreen) | [Travelling System](https://github.com/berno9/ProjetoAED2) | ![](https://img.shields.io/badge/preview-N%2FA-lightgrey) |
+| CPD  | ⚡ Parallel Computing | ![](https://img.shields.io/badge/19.0-⭐-brightgreen) | [2 Assigns (Chat Rooms & Parallel tests)](https://github.com/alexandre2004costa/CPD) | ![](https://img.shields.io/badge/preview-N%2FA-lightgrey) |
+| CG   | 🎨 Computer Graphics | ![](https://img.shields.io/badge/19.0-⭐-brightgreen) | [Scene w Heli, Fire, Water ...](https://github.com/alexandre2004costa/Computa-o-Gr-fica) | ![](https://img.shields.io/badge/preview-N%2FA-lightgrey) |
+| PFL  | 🧮 Functional Programming | ![](https://img.shields.io/badge/18.4-🔵-blue) | [Haskell Graph Functions](https://github.com/alexandre2004costa/PFL-project) | ![](https://img.shields.io/badge/preview-N%2FA-lightgrey) |
+| PFL  | 🧮 Functional Programming | ![](https://img.shields.io/badge/18.3-🔵-blue) | [Blinq](https://github.com/alexandre2004costa/PFL2) | ![](https://img.shields.io/badge/preview-N%2FA-lightgrey) |
+| PI   | 🧠 Neuroscience & Computing | ![](https://img.shields.io/badge/18.0-🔵-blue) | [Spiking Neural Networks](https://github.com/alexandre2004costa/Spinking-Neural-Networks) | ![](https://github.com/alexandre2004costa/Spinking-Neural-Networks/blob/master/SNN.gif) |
+| IA   | 🤖 Artificial Intelligence | ![](https://img.shields.io/badge/18.0-🔵-blue) | [Loan Approval Prediction](https://github.com/alexandre2004costa/IA_project2) | ![](https://img.shields.io/badge/preview-N%2FA-lightgrey) |
+| LTW  | 🌐 Web Technologies | ![](https://img.shields.io/badge/17.5-🔵-blue) | [DABintage Website](https://github.com/FEUP-LTW-2024/ltw-project-2024-ltw04g06) | ![](https://img.shields.io/badge/preview-N%2FA-lightgrey) |
+| ESOF | 🛠️ Software Engineering | ![](https://img.shields.io/badge/17.5-🔵-blue) | [ForumFlow App](https://github.com/FEUP-LEIC-ES-2023-24/2LEIC04T5) | ![](https://img.shields.io/badge/preview-N%2FA-lightgrey) |
+| LDTS | 🕹️ Game Development | ![](https://img.shields.io/badge/14.5-🔵-blue) | [PacMan Game](https://github.com/FEUP-LDTS-2023/project-l04gr04) | ![PacMan Game](https://github.com/FEUP-LDTS-2023/project-l04gr04/blob/master/gifs_images/scattergif.gif) |
 
-<h3 align="left">MIA</h3>
+<h3 align="left">MIA — Mestrado em Inteligência Artificial</h3>
 
-| UC | Grade | Project Name | Preview |
-|----|-------|--------------|---------|
-| SAAD | ![](https://img.shields.io/badge/18.4-🔵-blue) | [Mixed-integer Programming and Constraint Programming on Aircraft Landing](https://github.com/gksoztrk/saad_project) | ![](https://img.shields.io/badge/preview-N%2FA-lightgrey) |
-| IAS  | ![](https://img.shields.io/badge/17.0-🔵-blue) | [Synthetic Datasets as an Ethical Laboratory](https://github.com/alexandre2004costa/Synthetic_Datasets_as_an_Ethical_Laboratory) | ![](https://img.shields.io/badge/preview-N%2FA-lightgrey) |
-| ICD  | ![](https://img.shields.io/badge/17.0-🔵-blue) | [Predicting Heart diseases on children](https://github.com/alexandre2004costa/ICD) | ![](https://img.shields.io/badge/preview-N%2FA-lightgrey) |
+| UC | Area | Grade | Project Name | Preview |
+|----|------|-------|--------------|---------|
+| TRI  | 🤖 Robotics | ![](https://img.shields.io/badge/19.5-⭐-brightgreen) | [Autonomous fully Reactive Robot Driving](https://github.com/El-Castro/TRI-Five) | ![](https://img.shields.io/badge/preview-N%2FA-lightgrey) |
+| SAAD | 🔢 Optimization | ![](https://img.shields.io/badge/18.4-🔵-blue) | [Mixed-integer Programming and Constraint Programming on Aircraft Landing](https://github.com/gksoztrk/saad_project) | ![](https://img.shields.io/badge/preview-N%2FA-lightgrey) |
+| TRI  | 🤖 Robotics | ![](https://img.shields.io/badge/18.3-🔵-blue) | [Reinforcement Learning Boxing Humanoid](https://github.com/alexandre2004costa/TRI-Punch) | ![](https://img.shields.io/badge/preview-N%2FA-lightgrey) |
+| PLN  | 💬 Natural Language Processing | ![](https://img.shields.io/badge/18.1-🔵-blue) | [NLP strategies to classify emails as Ham/Spam/Phish](https://github.com/alexandre2004costa/NLP) | ![](https://img.shields.io/badge/preview-N%2FA-lightgrey) |
+| VC   | 👁️ Computer Vision | ![](https://img.shields.io/badge/17.7-🔵-blue) | [Computer Vision Ball and Table detection of Pool Table](https://github.com/filipag3raldes/VC-PROJ) | ![](https://img.shields.io/badge/preview-N%2FA-lightgrey) |
+| ACPR | 🧬 Deep Learning | ![](https://img.shields.io/badge/17.0-🔵-blue) | [Face Detection and Face Generation](https://github.com/El-Castro/ACPR-DeepRL) | ![](https://img.shields.io/badge/preview-N%2FA-lightgrey) |
+| IAS  | ⚖️ AI Ethics & Security | ![](https://img.shields.io/badge/17.0-🔵-blue) | [Synthetic Datasets as an Ethical Laboratory](https://github.com/alexandre2004costa/Synthetic_Datasets_as_an_Ethical_Laboratory) | ![](https://img.shields.io/badge/preview-N%2FA-lightgrey) |
+| ICD  | 📊 Data Science | ![](https://img.shields.io/badge/17.0-🔵-blue) | [Predicting Heart diseases on children](https://github.com/alexandre2004costa/ICD) | ![](https://img.shields.io/badge/preview-N%2FA-lightgrey) |
 
 ---
 

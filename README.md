@@ -75,7 +75,7 @@
 
 | UC | Area | Grade | Project Name | Preview |
 |----|------|-------|--------------|---------|
-| COMP | 🔨 Compilers | ![](https://img.shields.io/badge/20.0-🏆-gold) | [Compilers](https://github.com/alexandre2004costa/Compilers/tree/master) | ![](https://img.shields.io/badge/preview-N%2FA-lightgrey) |
+| COMP | 🔨 Compilers | ![](https://img.shields.io/badge/20.0-🏆-gold) | [Compilers](https://github.com/alexandre2004costa/Compilers/tree/master) | <a href="https://github.com/alexandre2004costa/Compilers"><img src="https://raw.githubusercontent.com/alexandre2004costa/Compilers/HEAD/docs/media/hero.gif" width="240" alt="Java-- compiler"></a> |
 | FSI  | 🔒 Cybersecurity | ![](https://img.shields.io/badge/20.0-🏆-gold) | [Labs & CTFs](https://github.com/alexandre2004costa/FSI_LABS) | ![](https://img.shields.io/badge/preview-N%2FA-lightgrey) |
 | LCOM | 🖥️ Low-Level Programming | ![](https://img.shields.io/badge/19.9-⭐-brightgreen) | [Aerial Ambush Game](https://github.com/alexandre2004costa/Lcom-project) | <a href="https://github.com/alexandre2004costa/Lcom-project"><img src="https://raw.githubusercontent.com/alexandre2004costa/Lcom-project/HEAD/docs/media/hero.gif" width="240" alt="Aerial Ambush Game"></a> |
 | DA   | 📐 Algorithm Design | ![](https://img.shields.io/badge/19.8-⭐-brightgreen) | [Water Flow](https://github.com/SofiaX5/DA_1) | <a href="https://github.com/SofiaX5/DA_1"><img src="https://raw.githubusercontent.com/SofiaX5/DA_1/HEAD/docs/media/hero.gif" width="240" alt="Water Flow"></a> |
@@ -104,7 +104,7 @@
 | VC   | 👁️ Computer Vision | ![](https://img.shields.io/badge/17.7-🔵-blue) | [Computer Vision Ball and Table detection of Pool Table](https://github.com/alexandre2004costa/VC-PROJ) | ![](https://img.shields.io/badge/preview-N%2FA-lightgrey) |
 | ACPR | 🧬 Deep Learning | ![](https://img.shields.io/badge/17.0-🔵-blue) | [Face Detection and Face Generation](https://github.com/alexandre2004costa/ACPR-DeepRL) | <a href="https://github.com/alexandre2004costa/ACPR-DeepRL"><img src="https://raw.githubusercontent.com/alexandre2004costa/ACPR-DeepRL/HEAD/docs/media/hero.gif" width="240" alt="Deepfake faces"></a> |
 | IAS  | ⚖️ AI Ethics & Security | ![](https://img.shields.io/badge/17.0-🔵-blue) | [Synthetic Datasets as an Ethical Laboratory](https://github.com/alexandre2004costa/Synthetic_Datasets_as_an_Ethical_Laboratory) | <a href="https://github.com/alexandre2004costa/Synthetic_Datasets_as_an_Ethical_Laboratory"><img src="https://raw.githubusercontent.com/alexandre2004costa/Synthetic_Datasets_as_an_Ethical_Laboratory/HEAD/docs/media/hero.gif" width="240" alt="Synthetic datasets"></a> |
-| ICD  | 📊 Data Science | ![](https://img.shields.io/badge/17.0-🔵-blue) | [Predicting Heart diseases on children](https://github.com/alexandre2004costa/ICD) | ![](https://img.shields.io/badge/preview-N%2FA-lightgrey) |
+| ICD  | 📊 Data Science | ![](https://img.shields.io/badge/17.0-🔵-blue) | [Predicting Heart diseases on children](https://github.com/alexandre2004costa/ICD) | <a href="https://github.com/alexandre2004costa/ICD"><img src="https://raw.githubusercontent.com/alexandre2004costa/ICD/HEAD/docs/media/hero.png" width="240" alt="Predicting abnormal heart exams"></a> |
 
 ---
 
